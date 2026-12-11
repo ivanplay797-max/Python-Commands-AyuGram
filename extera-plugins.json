@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "Python Commands",
+  "description": "Пользовательские команды чата на ограниченном Python-подобном синтаксисе.",
+  "author": "ivanplay797-max",
+  "homepage": "https://github.com/ivanplay797-max/Python-Commands-AyuGram",
+  "plugins": [
+    {
+      "id": "python_commands",
+      "name": "Python Commands",
+      "description": "Создавай собственные команды /name и .name с ограниченным Python-подобным синтаксисом.",
+      "author": "ivanplay797-max",
+      "version": "0.1.0",
+      "icon": "exteraPlugins/1",
+      "app_version": ">=12.5.1",
+      "sdk_version": ">=1.4.4.3",
+      "category": [
+        "chats",
+        "tools"
+      ],
+      "file": "plugins/python_commands/python_commands.plugin",
+      "sha256": "6a2caa6f3d27be8af3eb67d7305c393763e3e5acd290618cdb7dcd3a82448fae",
+      "size": 21212,
+      "updated_at": "2026-12-12T00:00:00Z"
+    }
+  ]
+}
