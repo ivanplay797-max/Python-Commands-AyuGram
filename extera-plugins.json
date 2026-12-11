@@ -19,8 +19,8 @@
         "tools"
       ],
       "file": "plugins/python_commands/python_commands.plugin",
-      "sha256": "6a2caa6f3d27be8af3eb67d7305c393763e3e5acd290618cdb7dcd3a82448fae",
-      "size": 21212,
+      "sha256": "4bf2ee5f7a3ae17eafadb8ec7930891c86824aa2fd2e860333908665a52a8c74",
+      "size": 21220,
       "updated_at": "2026-12-12T00:00:00Z"
     }
   ]
