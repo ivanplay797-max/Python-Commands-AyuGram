@@ -10,7 +10,7 @@
       "name": "Python Commands",
       "description": "Создавай собственные команды /name и .name с ограниченным Python-подобным синтаксисом.",
       "author": "ivanplay797-max",
-      "version": "0.1.0",
+      "version": "1.0.0",
       "icon": "exteraPlugins/1",
       "app_version": ">=12.5.1",
       "sdk_version": ">=1.4.4.3",
